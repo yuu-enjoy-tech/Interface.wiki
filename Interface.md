@@ -6,9 +6,13 @@
 
 「歩くインタフェース」
 interface Iwalk
+
 {
+
   void walk();
+
 }
+
 
 
 class TanakaTaro: Iwalk
