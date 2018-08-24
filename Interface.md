@@ -15,29 +15,29 @@
 
 //走るインタフェース・・・「犬の走り方について実装してね！」ということ
 
-interface IRun
-{
-    int RunSpeed{get;set;};//走る速さ
-    void RunMethod();//走り方についてのメソッド
-}
+> interface IRun
+> {
+>     int RunSpeed{get;set;};//走る速さ
+>     void RunMethod();//走り方についてのメソッド
+> }
 
 
 //走るインターフェースを継承した犬クラス・・・Interfaceが継承されているので、そこで指定されている機能を実装する必要があります。
 
-class void Dog: IRun
-{
-   //走るスピードのgetter,setter
-   public int RunSpeed
-　 {
-     get;set;
-   }
+> class void Dog: IRun
+> {
+>    //走るスピードのgetter,setter
+>    public int RunSpeed
+> 　 {
+>      get;set;
+>    }
 
-   //例えば走り方の特徴なども記載して、走り方を実装します
-   public void RunMethod()
-   {
-      //「速く走る犬にしたい！！」と思うなら、そのような実装を行います。
-   }
-}
+>    //例えば走り方の特徴なども記載して、走り方を実装します
+>    public void RunMethod()
+>    {
+>       //「速く走る犬にしたい！！」と思うなら、そのような実装を行います。
+>    }
+> }
 
 # インターフェースの決まりごと
 インターフェースを作る際の決まり事です。
