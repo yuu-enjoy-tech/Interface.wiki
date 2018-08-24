@@ -17,8 +17,8 @@
 //走るインタフェース・・・「犬の走り方について実装してね！」ということ<br/>
 interface IRun<br/>
 {<br/>
-    int RunSpeed{get;set;};//走る速さ<br/>
-    void RunMethod();//走り方についてのメソッド<br/>
+　　int RunSpeed{get;set;};//走る速さ<br/>
+　　void RunMethod();//走り方についてのメソッド<br/>
 }<br/>
 
 
@@ -26,17 +26,17 @@ interface IRun<br/>
 
 class void Dog: IRun<br/>
 {<br/>
-   //走るスピードのgetter,setter<br/>
-   public int RunSpeed<br/>
-　 {<br/>
-     get;set;<br/>
-   }<br/>
+　　//走るスピードのgetter,setter<br/>
+　　public int RunSpeed<br/>
+　　{<br/>
+　　　get;set;<br/>
+　　}<br/>
 <br/>
-   //例えば走り方の特徴なども記載して、走り方を実装します<br/>
-   public void RunMethod()<br/>
-   {<br/>
-      //「速く走る犬にしたい！！」と思うなら、そのような実装を行います。<br/>
-   }<br/>
+　　//例えば走り方の特徴なども記載して、走り方を実装します<br/>
+　　public void RunMethod()<br/>
+　　{<br/>
+　　　//「速く走る犬にしたい！！」と思うなら、そのような実装を行います。<br/>
+　　}<br/>
 }<br/>
 <br/>
 
